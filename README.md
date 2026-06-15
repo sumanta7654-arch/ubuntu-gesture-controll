@@ -76,7 +76,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/sumanta7654-arch/ubuntu-gesture-controll.git
-cd gesture-controller
+cd ubuntu-gesture-controll
 ```
 
 Run the scripts:
